@@ -1,0 +1,607 @@
+# LAST STOP — SURVIVAL, CRAFTING AND ADVENTURE EXPANSION
+
+IMPORTANT CREATIVE DIRECTION CHANGE:
+
+LAST STOP should no longer be primarily a horror game.
+
+Transform it into a cooperative survival adventure with light supernatural mystery, exploration, resource gathering, crafting, train progression, environmental challenges and chaotic multiplayer gameplay.
+
+Take inspiration from PEAK's fun cooperative interactions, exploration and unpredictable situations.
+
+The game should feel adventurous, immersive, exciting and occasionally mysterious.
+
+Make players laugh, work together, explore beautiful environments and occasionally encounter genuinely dangerous situations.
+
+Avoid relying on constant darkness, jump scares, gore or relentless horror.
+
+Use a much more colourful environmental palette, beautiful landscapes, warm train interiors, dynamic weather and memorable characters.
+
+The game should be enjoyable even when absolutely nothing scary is happening.
+
+---
+
+# 1. RESOURCE GATHERING
+
+Create a complete resource gathering system.
+
+Resources must physically exist in the world and require appropriate tools or interactions to collect.
+
+Every resource should have multiple potential uses.
+
+## WOOD
+
+Players need to chop down trees.
+
+Implement:
+- Different tree species.
+- Different wood types.
+- Tree chopping animations.
+- Tree falling physics.
+- Fallen logs.
+- Branch collection.
+- Wood splitting.
+- Wood storage.
+- Wood transportation.
+
+Players must equip an axe to chop down larger trees.
+
+Small branches can be collected without tools.
+
+Trees should fall in physically believable directions, with appropriate sounds and particle effects.
+
+Cut trees should leave stumps.
+
+Do not instantly regenerate trees after collection.
+
+Use a procedural regrowth system over longer campaign periods where appropriate.
+
+Wood is used for:
+- Train heating.
+- Campfires.
+- Crafting.
+- Repairs.
+- Building structures.
+- Creating tools.
+- Crafting furniture.
+
+## STONE AND MINERALS
+
+Players need pickaxes to mine certain rock formations.
+
+Create:
+- Small rocks.
+- Large rock formations.
+- Ore deposits.
+- Coal deposits.
+- Iron deposits.
+- Copper deposits.
+- Rare minerals.
+
+Different pickaxes should mine different materials.
+
+Mining should involve physical interaction, animations, sounds and resource drops.
+
+Materials are used for:
+- Crafting.
+- Tool upgrades.
+- Train repairs.
+- Reinforcement.
+- Equipment construction.
+
+## PLANTS AND NATURAL RESOURCES
+
+Add:
+- Berries.
+- Mushrooms.
+- Herbs.
+- Fibers.
+- Branches.
+- Plant materials.
+- Animal-derived materials where appropriate.
+- Natural crafting ingredients.
+
+Make some plants seasonal.
+
+Some resources should only appear in specific environments.
+
+---
+
+# 2. AXES, PICKAXES AND TOOLS
+
+Create a proper tool progression system.
+
+All tools should be physically visible when equipped.
+
+Tools must have durability, animations, sounds and upgrade possibilities.
+
+### AXES
+
+1. Improvised Axe.
+2. Stone Axe.
+3. Basic Metal Axe.
+4. Reinforced Axe.
+5. Advanced Forestry Axe.
+
+Better axes should improve chopping speed and durability.
+
+### PICKAXES
+
+1. Improvised Pickaxe.
+2. Stone Pickaxe.
+3. Iron Pickaxe.
+4. Reinforced Pickaxe.
+5. Advanced Mining Pickaxe.
+
+Higher-tier pickaxes should access stronger mineral deposits.
+
+### OTHER TOOLS
+
+- Hammer.
+- Shovel.
+- Saw.
+- Knife.
+- Fishing rod.
+- Repair kit.
+- Crowbar.
+- Lantern.
+- Rope.
+- Compass.
+- Binoculars.
+- Portable stove.
+- Water container.
+- First-aid kit.
+
+Add tool upgrades and customization.
+
+Tools must be recoverable if dropped, and some may break when their durability reaches zero.
+
+Do not make basic tools unnecessarily expensive or difficult to obtain.
+
+---
+
+# 3. FUEL SYSTEM
+
+Fuel is essential to the entire experience.
+
+The train consumes fuel whenever it travels.
+
+Players need to regularly find, collect, store and transport fuel.
+
+Create several fuel types:
+
+### WOOD
+- Easy to find.
+- Relatively low energy output.
+- Useful during early game.
+- Can be collected in forests.
+
+### COAL
+- More efficient than wood.
+- Found in mining locations.
+- Can be purchased or collected from abandoned facilities.
+
+### DIESEL
+- Used by upgraded locomotive systems.
+- Found at fuel depots, industrial facilities and abandoned settlements.
+- Must be stored in dedicated containers.
+
+### ADVANCED FUEL
+A late-game upgrade that allows improved engine efficiency.
+
+## Fuel mechanics
+
+- Visible fuel gauge.
+- Fuel consumption based on locomotive operation.
+- Different engines have different efficiency.
+- Fuel storage upgrades.
+- Physical refuelling interactions.
+- Emergency fuel reserves.
+- Randomized fuel depot locations.
+- Rare low-fuel encounters.
+
+When fuel reaches a critical level, notify the crew.
+
+Do not make the game unfair by randomly draining fuel too quickly.
+
+Give players enough opportunities to prepare.
+
+---
+
+# 4. HEATING SYSTEM
+
+Heating should be one of the most important train management mechanics.
+
+The train must maintain a comfortable temperature.
+
+Create heating equipment in multiple carriages.
+
+Players can install:
+- Wood stoves.
+- Coal heaters.
+- Advanced electric heaters.
+- Improved insulation.
+- Window insulation.
+- Emergency heating systems.
+
+Each carriage should have its own temperature.
+
+Opening doors and windows should affect heat distribution.
+
+Weather conditions should influence heating requirements.
+
+Players must regularly supply fuel to heaters.
+
+Create visible temperature indicators.
+
+Players should physically interact with heating equipment, add fuel and perform maintenance.
+
+A fully upgraded train should be much more comfortable than the starting train.
+
+Include different heating upgrades that improve efficiency and temperature distribution.
+
+---
+
+# 5. FOOD AND COOKING SYSTEM
+
+Food should be an actual gameplay system, not just an inventory icon.
+
+Players need to find, collect, cook and store food.
+
+## Food types
+
+- Canned food.
+- Dried fruit.
+- Berries.
+- Mushrooms.
+- Vegetables.
+- Bread.
+- Meat.
+- Soup ingredients.
+- Fishing catches.
+- Packaged meals.
+- Emergency rations.
+
+## Cooking
+
+Add a functioning train kitchen.
+
+Players can prepare meals using ingredients.
+
+Create recipes such as:
+- Vegetable soup.
+- Mushroom stew.
+- Cooked fish.
+- Grilled meat.
+- Berry preserves.
+- Warm tea.
+- Simple sandwiches.
+
+Food should restore hunger and provide different bonuses.
+
+Some meals can temporarily improve stamina recovery or cold resistance.
+
+## Food storage
+
+- Refrigerators.
+- Freezer compartments.
+- Storage cabinets.
+- Food crates.
+- Preservation containers.
+
+Some food should spoil over time.
+
+Preserved food should last longer.
+
+Include a system where players can work together to prepare large meals.
+
+Make cooking visually satisfying.
+
+---
+
+# 6. CLOTHING AND EQUIPMENT CRAFTING
+
+Players must create their own clothing through gathering and crafting.
+
+Clothing is essential for surviving different weather conditions.
+
+Create a layered clothing system.
+
+Equipment slots:
+
+- Headwear.
+- Jacket.
+- Shirt.
+- Gloves.
+- Trousers.
+- Boots.
+- Backpack.
+- Optional accessories.
+
+## Clothing materials
+
+- Fabric.
+- Wool.
+- Leather.
+- Natural fibers.
+- Insulating materials.
+- Animal-derived materials.
+- Recovered industrial textiles.
+
+Players can find some materials in abandoned houses, warehouses and clothing stores.
+
+Other materials must be crafted or gathered.
+
+## Clothing progression
+
+### BASIC
+Ordinary clothing with limited cold protection.
+
+### INSULATED
+Improved protection against cold temperatures.
+
+### WINTER
+Heavy winter jackets, gloves and boots.
+
+### ADVANCED
+Specialized clothing with improved insulation and utility.
+
+### EXPEDITION
+High-quality equipment intended for the most extreme environments.
+
+Every clothing item should have its own visual appearance.
+
+Clothing should physically change the player's character model.
+
+Include different colour combinations, cosmetic customization and accessories.
+
+Weatherproof clothing can reduce the effects of rain and snow.
+
+Clothing can become wet, damaged or dirty and require drying or repairs.
+
+Do not turn clothing crafting into an excessively complicated grind.
+
+---
+
+# 7. INVENTORY AND RESOURCE MANAGEMENT
+
+Create a polished inventory.
+
+Use a visual grid-based system.
+
+Players have:
+- Personal inventory.
+- Quick-access equipment slots.
+- Tool slots.
+- Clothing slots.
+- Backpack storage.
+- Shared train storage.
+
+Each item should have:
+- Icon.
+- Name.
+- Description.
+- Weight.
+- Stack size.
+- Durability where applicable.
+- Crafting information.
+- Sell or trade value where applicable.
+
+Carrying too much should gradually affect movement and stamina.
+
+Allow players to drop, pick up, transfer, store and share items.
+
+Add the ability to throw selected objects to teammates.
+
+Create physical storage containers inside the train.
+
+---
+
+# 8. CRAFTING SYSTEM
+
+Create an expandable crafting system.
+
+Crafting stations should exist physically inside the train.
+
+Stations:
+
+1. Workbench.
+2. Toolbench.
+3. Clothing station.
+4. Cooking station.
+5. Medical station.
+6. Repair station.
+7. Material processing station.
+
+Players should interact with each station to open its crafting interface.
+
+Crafting recipes should unlock through:
+- Player progression.
+- Collected blueprints.
+- Environmental discoveries.
+- Train upgrades.
+- Special objectives.
+
+Example recipes:
+
+Wood + Fiber = Basic Repair Materials.
+
+Wood + Metal = Basic Tool.
+
+Fabric + Fiber = Clothing Component.
+
+Iron + Wood = Reinforced Tool.
+
+Food Ingredients + Water = Cooked Meal.
+
+Make crafting satisfying and intuitive.
+
+Include animations for crafting objects where practical.
+
+---
+
+# 9. CAMPING AND OUTDOOR SURVIVAL
+
+Allow players to establish temporary camps during expeditions.
+
+Craftable structures:
+
+- Campfire.
+- Basic tent.
+- Storage box.
+- Temporary shelter.
+- Workbench.
+- Cooking station.
+- Lantern posts.
+- Simple defensive barriers.
+
+Players can gather wood and stone to construct them.
+
+Camps should provide temporary protection from weather.
+
+Campfires should provide warmth, light and a place to cook.
+
+Players can sit around campfires and interact with their surroundings.
+
+Camping should create enjoyable multiplayer moments.
+
+---
+
+# 10. TRAIN MANAGEMENT AND UPGRADE PROGRESSION
+
+The train should gradually become a customized mobile survival base.
+
+Players should physically install upgrades.
+
+Add:
+
+- Larger fuel tanks.
+- Improved engines.
+- More efficient heating.
+- Additional carriages.
+- Better food storage.
+- Improved kitchens.
+- Clothing storage.
+- Bigger workshops.
+- Advanced medical rooms.
+- Improved suspension.
+- Stronger braking systems.
+- Better train lighting.
+- Improved navigation.
+- Weather detection.
+- Exterior equipment racks.
+- Additional sleeping areas.
+
+Upgrades should require different resource combinations.
+
+Players should have to decide which improvements are most important.
+
+The entire train should visibly evolve throughout a campaign.
+
+---
+
+# 11. MAKE THE GAME MORE FUN
+
+Avoid making every activity stressful.
+
+Add enjoyable interactions:
+
+- Players can sit together around the train's kitchen.
+- Players can throw small objects.
+- Players can carry oversized logs together.
+- Players can help each other transport heavy equipment.
+- Players can fish at suitable locations.
+- Players can explore optional areas without being rushed.
+- Players can decorate their sleeping areas.
+- Players can customize backpacks and tools.
+- Players can prepare meals together.
+- Players can build temporary camps.
+- Players can take group photographs.
+- Players can discover rare scenic locations.
+- Players can unlock funny character animations.
+- Players can complete optional challenges.
+
+Introduce physics-driven interactions inspired by cooperative adventure games.
+
+Add playful animations and occasional humorous events.
+
+The game should generate memorable moments naturally.
+
+---
+
+# 12. REVISED ENVIRONMENTAL DESIGN
+
+Move away from an exclusively dark horror aesthetic.
+
+Make the environment beautiful, detailed and varied.
+
+Include:
+
+- Autumn forests.
+- Snowy mountains.
+- Crystal-clear frozen lakes.
+- Sunny winter mornings.
+- Misty valleys.
+- Pine forests.
+- Scenic railway bridges.
+- Mountain villages.
+- Colourful autumn towns.
+- Abandoned industrial locations.
+- Beautiful sunsets.
+- Snow-covered cabins.
+- Coastal railway routes.
+
+Use strong environmental composition.
+
+Include rich daylight scenes, warm evening lighting, atmospheric sunsets and dramatic weather.
+
+Use cinematic rendering without making every area dark.
+
+The game should feel like an adventure worth exploring.
+
+Keep supernatural mystery as a secondary element.
+
+Creatures should be rare enough to make encounters memorable rather than constantly interrupting gameplay.
+
+---
+
+# FINAL CREATIVE DIRECTION
+
+LAST STOP is a cooperative survival adventure about travelling through an unpredictable world, collecting resources, crafting equipment, maintaining a train, exploring beautiful environments and surviving together.
+
+The train is the crew's home.
+
+The wilderness is the playground.
+
+The weather is a challenge.
+
+Resources are valuable.
+
+Exploration is rewarding.
+
+Teamwork is essential.
+
+Make players genuinely enjoy spending time together inside this world.
+make it in three.js
+[Les 10 trajets en train les plus époustouflants de France | Skarlett](https://images.openai.com/static-rsc-4/q9U7oBwZcSevRuUSuO7s6l6yeJO9axcM03kGu6ANri0bpjztQpBy3KLwvD2dARt5q8uAgqHXluZSrcpIKT1pvTFiG7BHybufk1YUc2Djo-C6msQUvtchmY1GJfwoIZzUV56eDcpQwBpRgzDn9mY6FrnFcYkIKgLVtkX7hR45Caw?purpose=inline)
+AUTUMN
+Golden leaves, orange forests, warm sunlight, dramatic clouds and green mountain valleys.
+[Old steam train snow locomotive | Premium Photo Illustration - rawpixel](https://images.openai.com/static-rsc-4/KDGirL_BzTqO1Z0R2aVRW2zlWG8MKSJRJVFiPQud4LtKGYIWrGiHAChLTeM6Nqt36ah1d9wH8bNmShN54CRtAlL16kZ0TN7IQk7lXGQWCkHitrk1XZbToPDeXCweJPcS7Qqj1WYp1e-K3Bvq97V-XIMnmquphBapWbkD84YyxCU?purpose=inline)
+WINTER
+Snow-covered forests, frozen lakes, enormous white mountains and bright blue skies.
+[An Important Update — Guide to Europe](https://images.openai.com/static-rsc-4/R82kMSk0GHePH1neulvND6RUKx7iSFsh6qUGySvV5zApJr8Lq5vPMOWtzrviHgtm6pKPAhtM_NOBFAu-VFeeURT9PPu7RYNsCsh-25cPmLrX6fJ2C3wN-Dg2hivV-JAkM7F590562m6ejtzq1W9td4WW9P-_0FC_s5b1J8wYuiA?purpose=inline)
+SPRING
+Flower-filled meadows, flowing rivers, waterfalls and fresh green forests.
+[Kandinsky 5 | Pro | Image to Video | AI Model | Eachlabs](https://images.openai.com/static-rsc-4/BkYSpt7rUslGK2wXlY-7eDmZ_EkrtCDz3ohjUXCJ_vzJN1dIyvkDzN6_EmItzViVNFXRRzALr0DpJk4vddUiHYdq57jdAwkjGkgG4h1qS360RKrOWX37S1BT9hT7ePZ0R5racFYrd9R3sprkn1ZOQgsCh0FTP_wXtxuE1rVOH4k?purpose=inline)
+SUMMER
+Dense green forests, clear lakes, sunny valleys and warm evenings.Important visual detail: Don't make every carriage look brand new. Add scratches, slightly faded upholstery, dusty windows, old photographs, hanging coats, blankets, newspapers and personal belongings. Those little details will make the train feel like an actual home.Keep it simple:
+
+* Dark brown wooden walls.
+* Basic wooden or leather benches.
+* Small brass lamps.
+* Large rectangular windows.
+* Simple overhead luggage racks.
+* Old-fashioned doors and handles.
+* Slightly scratched wooden floors.
+* Minimal decorations.
+
+make the train long af, make the train longer when its 1+ person, so multiplayer. Make it work, make the game look really really cinematic, make no mistakes, add door openings, make it be less horror tho
